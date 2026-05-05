@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Data and model artifacts
+data/
+models/
+sql/predictions.db
+powerbi/sample_predictions.csv
+predictions.csv
+
+# OS files
+.DS_Store
+Thumbs.db
