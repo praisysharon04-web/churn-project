@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Telco Churn Project
 
 This project is structured for a full churn analytics pipeline:
@@ -42,3 +43,6 @@ streamlit run app.py
 - `src/train_model.py` trains logistic regression, random forest, and optionally XGBoost/LightGBM if installed.
 - `sql/queries.sql` includes example risk and revenue-at-risk queries for the predictions database.
 - `powerbi/README.md` contains suggested KPI cards and visuals.
+=======
+# churn-project
+>>>>>>> 21a771dfa1cc0d2d64c99b561271044503db56e3
